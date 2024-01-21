@@ -46,20 +46,23 @@ Una amenaza es la posibilidad de que un sistema vulnerable sea atacado y sufra d
 
 Podemos nombrar las amenazas más importantes a las que se enfrenta una infraestructura IT son:
 
-Código malicioso. Estos ataques malware atacan dispositivos y servidores con el fin de robar información sensible, como datos bancarios o credenciales de acceso. Los ataques ransomware son una de las mayores amenazas hoy en día para los sistemas informáticos de las empresas.
-Robo de identidad. Otra amenaza que pone en riesgo los sistemas de una organización es el phishing o robo de identidad. La amenaza consiste en engañar al usuario para que facilite de forma involuntaria sus credenciales de acceso a un tercero que las utilizará de forma fraudulenta.
-Amenazas Persistentes Avanzadas. Las conocidas como APT (Amenazas Persistentes Avanzadas) son ataques coordinados que se dirigen a una empresa para robar sus datos. Son una de las amenazas más difíciles de detectar, ya que utilizan técnicas de ingeniería social.
-Denegación de servicio. Los ataques DDoS son una amenaza que se cierne sobre servidores que pretenden ser colapsados enviándoles una enorme cantidad de peticiones (haciendo que no puedan atenderlas, e incluso que terminen cayendo).
-Negligencia. Los usuarios suelen ser la mayor amenaza para un sistema informático. Los errores humanos y el no incumplimiento de las políticas y normas de seguridad de la empresa ponen en peligro los sistemas y los datos de la empresa.
+> *Código malicioso. Estos ataques malware atacan dispositivos y servidores con el fin de robar información sensible, como datos bancarios o credenciales de acceso. Los ataques ransomware son una de las mayores amenazas hoy en día para los sistemas informáticos de las empresas.
+> *Robo de identidad. Otra amenaza que pone en riesgo los sistemas de una organización es el phishing o robo de identidad. La amenaza consiste en engañar al usuario para que facilite de forma involuntaria sus credenciales de acceso a un tercero que las utilizará de forma fraudulenta.
+> *Amenazas Persistentes Avanzadas. Las conocidas como APT (Amenazas Persistentes Avanzadas) son ataques coordinados que se dirigen a una empresa para robar sus datos. Son una de las amenazas más difíciles de detectar, ya que utilizan técnicas de ingeniería social.
+> *Denegación de servicio. Los ataques DDoS son una amenaza que se cierne sobre servidores que pretenden ser colapsados enviándoles una enorme cantidad de peticiones (haciendo que no puedan atenderlas, e incluso que terminen cayendo).
+> *Negligencia. Los usuarios suelen ser la mayor amenaza para un sistema informático. Los errores humanos y el no incumplimiento de las políticas y normas de seguridad de la empresa ponen en peligro los sistemas y los datos de la empresa.
 
 # Impacto
 El impacto de la seguridad de la información es la consecuencia de una violación de la política de seguridad de la información. Es el impacto que resulta de un ataque o intento de ataque a la postura de seguridad de la información de una organización. La evaluación de riesgos de una organización identifica los tipos y la magnitud de tales amenazas, así como su vulnerabilidad a ellas, dicha evaluación de riesgos debe incluir todas las violaciones de datos conocidas, las pérdidas u otros incidentes que hayan ocurrido en el pasado, pero también examinar las amenazas actuales a las que se enfrenta una organización.
 
 ## MFA
 La autenticación multifactor (MFA) es un proceso de registro en varios pasos que requiere que los usuarios ingresen algo más de información que simplemente una contraseña. Por ejemplo, junto con la contraseña, los usuarios deberán ingresar un código que se envía a su correo electrónico, responder a una pregunta secreta o escanear una huella dactilar. Una segunda forma de autenticación puede ayudar a evitar el acceso no autorizado a una cuenta si la contraseña del sistema se ha visto expuesta.
-  *Reduce el riesgo de seguridad
-  *Permite iniciativas digitales
-  *Mejora la respuesta de seguridad
+>   *Reduce el riesgo de seguridad
+>   *Permite iniciativas digitales
+>   *Mejora la respuesta de seguridad 
+
+![image](https://github.com/ChristianLeonardoSalasSandiel/EVIDENCIAS_DATA_SECURITY_/assets/54339839/a73953a9-7ba4-4207-aca3-ebb2d3cbdf14)
+
 
 
 
