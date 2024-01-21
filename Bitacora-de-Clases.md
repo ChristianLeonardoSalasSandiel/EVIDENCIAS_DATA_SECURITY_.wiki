@@ -1,24 +1,19 @@
 # BITÁCORA DE CLASES
 ## Apuntes:
-Mineria en datos
 
-pasos para aplicar mineria.
-1. ¿cual es el problema a resolver?
-2. seleccióna metodologia:
-	-ciencias de la computación.
-		WEKA: ya cuenta con todos los proceso disponibles.
-	-Estadisticos:
-		SAS: orientada a lo estadistico.
-	-Negocios: metodologia de CRISP.
-	TIPOS DE METODOLOGIA:
-METODOLOGIA FAYYED:
--Datos: selección de datos.
--Datos objetivo: Pre-procesamiento y limpieza.
--Datos procesados: Transformación y selección de caracteristicas.
-METODOLOGIA PROCESO KNOGLEDGE DATA DATABASE:
--datos seleccionados.
--procesamiento de datos (limpieza)
--identifiacion de patrones.
--evaluación interpretación.
+
+CIA TRIED
+para que la información se considere segura necesita de 3 factores:
+-Confidencialidad.
+-Integridad.
+-Disponibilidad.
+como protegerse ante un ataque de ransomware:
+-crear una copia de seguridad.
+-encriptar disco duro, base de datos (seguridad por capas)
+RIESGO: Probabilidad de que ocurra un evento que no estaba contemplado o era deseado.
+ANALISIS DE RIESGO: Categorización de recursos disponibles; medir el impacto de la perdida del recurso más importante.
+VULNERABILIDAD: Debilidad presente en un recurso que puede ser explotada por un agente malicioso.
+Build WIth: detectar plugins, lenguaje de programación de back end construido en una pagina web.
+CVE: muestra las vulnerabilidades de una herramienta.
 
 
