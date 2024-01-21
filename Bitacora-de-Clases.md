@@ -1,6 +1,7 @@
 # BITÁCORA DE CLASES
 ## Apuntes:
 
+### ### 18/01/2024
 
 CIA TRIED
 para que la información se considere segura necesita de 3 factores:
