@@ -17,4 +17,5 @@ VULNERABILIDAD: Debilidad presente en un recurso que puede ser explotada por un 
 Build WIth: detectar plugins, lenguaje de programación de back end construido en una pagina web.
 CVE: muestra las vulnerabilidades de una herramienta.
 
+/home/parrot/Desktop/Screenshot at 2024-01-23 18-14-33.png
 
