@@ -16,6 +16,8 @@ ANALISIS DE RIESGO: Categorización de recursos disponibles; medir el impacto de
 VULNERABILIDAD: Debilidad presente en un recurso que puede ser explotada por un agente malicioso.
 Build WIth: detectar plugins, lenguaje de programación de back end construido en una pagina web.
 CVE: muestra las vulnerabilidades de una herramienta.
+![image](https://github.com/ChristianLeonardoSalasSandiel/EVIDENCIAS_DATA_SECURITY_/assets/54339839/219c33b1-a7d1-4606-8191-1883b2a4a3d9)
 
-/home/parrot/Desktop/Screenshot at 2024-01-23 18-14-33.png
+
+
 
