@@ -41,5 +41,20 @@ garantiza que ninguna parte puede negar que envió o recibió un mensaje mediant
 Sianem:
 cualquier dispositivo en una red envia el registro de sus eventos a un sieaem.
 
+## 01/02/2024
+elasticsearh - opensearch para proyecto de seguridad de datos
 
-
+DATOS SIGUNIFICATIVOS A RESCATAR EN VISUALIZADOR DE EVENTOS:
+-fecha
+-hora
+-usuario
+-IP
+-recurso
+-acción
+pasar todos los eventos a logstash para normalizar los datos para posteriormente mandarlos a elasticsearch (Elasticsearch es un servidor de búsqueda basado en Lucene. Provee un motor de búsqueda de texto completo, distribuido y con capacidad de multitenencia con una interfaz web RESTful y con documentos)
+el objetivo de esto es implementar un SIEM (La Administración de eventos e información de seguridad (SIEM) es una solución de seguridad que ayuda a las organizaciones a detectar amenazas antes de que afecten el negocio.
+-retention policy: define la cantidad de tiempo que se mantienen el historial de los datos de eventos realizados (según la norma se descarta pasado un año).
+kibana: herramienta para visualizar los datos.
+clonar repositorio: en terminal: git repo (link)
+cd docker -elk 
+ 
