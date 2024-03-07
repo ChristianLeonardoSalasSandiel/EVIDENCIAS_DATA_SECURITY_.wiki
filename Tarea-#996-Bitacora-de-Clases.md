@@ -58,3 +58,33 @@ kibana: herramienta para visualizar los datos.
 clonar repositorio: en terminal: git repo (link)
 cd docker -elk 
  
+## clase 07/03/2024
+Organigrama de tecnologias:
+chief
+Arquitect nv 1,2,3
+Lead
+Sr
+Jr
+Traineer
+
+tema: arquitectura a 3 capas
+Nivel de presentación
+El nivel de presentación (frontend) es la interfaz de usuario y de comunicación de la aplicación, donde el usuario final interactúa con la aplicación. Su objetivo principal es mostrar información al usuario y recopilar datos de este. Este primer nivel se puede ejecutar en un navegador web como una aplicación de desktop o una interfaz gráfica de usuario (GUI). Los niveles de presentación web se suelen desarrollar utilizando HTML, CSS y JavaScript. Las aplicaciones de desktop se pueden escribir en una variedad de lenguajes, dependiendo de la plataforma.
+
+Nivel de aplicación
+El nivel de aplicación, también conocido como el nivel lógico o medio, es el núcleo de la aplicación. En este nivel, la información recopilada en el nivel de presentación se procesa, a veces contra otra información en el nivel de datos, utilizando la lógica empresarial, un conjunto específico de normas empresariales. El nivel de aplicación también puede añadir, suprimir o modificar datos en el nivel de datos. 
+
+El nivel de aplicación normalmente se desarrolla utilizando Python, Java, Perl, PHP o Ruby, y se comunica con el nivel de datos mediante llamadas  API. 
+
+Nivel de datos
+El nivel de datos, a veces denominado nivel de base de datos, nivel de acceso a datos o backend, es donde se almacena y gestiona la información procesada por la aplicación. Este puede ser un sistema relacional de gestión de base de datos, tal como PostgreSQL, MySQL, MariaDB, Oracle, DB2, Informix o Microsoft SQL Server, o en un servidor de base de datos NoSQL como Cassandra, CouchDB o MongoDB. 
+
+VCP (VIRTUAL PRIVET CLOUD):
+sección aislada de forma lógica en AWS para gestionar los recursos en una red virtual que uno mismo define se asigna a una región especifica por cada subred.
+
+Internet Gatwey: salida de internet para maquinas virtuales.
+Una gateway NAT es un servicio de traducción de direcciones de red (NAT). Puede utilizar una gateway NAT para que las instancias de una subred privada puedan conectarse a servicios fuera de la VPC, pero los servicios externos no pueden iniciar una conexión con esas instancias.
+1 nat gatwaey por cada instancia.
+
+*Security Groups: Un grupo de seguridad controla el tráfico al que se permite llegar y dejar los recursos a los que está asociado. Por ejemplo, después de asociar un grupo de seguridad a una instancia de EC2, controla el tráfico de entrada y salida de la instancia.
+*Acls: Una lista de control de acceso (ACL) de red permite o deniega el tráfico entrante o saliente específico en el nivel de subred. pueden permitir que un host acceda a una parte de la red y evitar que otro host acceda a la misma área. Filtran el tráfico según el tipo de tráfico.
