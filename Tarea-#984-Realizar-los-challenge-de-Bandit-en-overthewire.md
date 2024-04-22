@@ -88,4 +88,32 @@ vBgsyi/sN3RqRBcGU40fOoZyfAMT8s1m/uYv52O6IgeuZ/ujbjY=
 ---
 > p6ggwdNHncnmCNxuAt0KtKVq185ZU7AW
 ## Bandit Level 18 → Level 19
+![image](https://github.com/ChristianLeonardoSalasSandiel/EVIDENCIAS_DATA_SECURITY_/assets/54339839/42812a97-08a6-43d1-8750-b142926397fd)
+## Bandit Level 19 → Level 20
+![image](https://github.com/ChristianLeonardoSalasSandiel/EVIDENCIAS_DATA_SECURITY_/assets/54339839/8c4c5c84-5f35-4008-9fae-1cc557a45b4e)
+## Bandit Level 20 → Level 21
+![image](https://github.com/ChristianLeonardoSalasSandiel/EVIDENCIAS_DATA_SECURITY_/assets/54339839/9d0f3b16-cec2-4548-86e5-7fe56e361f95)
+## Bandit Level 22 → Level 23
+![image](https://github.com/ChristianLeonardoSalasSandiel/EVIDENCIAS_DATA_SECURITY_/assets/54339839/7fc94e9c-453b-439b-a366-90fe83e5f033)
+## Bandit Level 23 → Level 24
+![image](https://github.com/ChristianLeonardoSalasSandiel/EVIDENCIAS_DATA_SECURITY_/assets/54339839/5f401ab4-6d4c-4879-8f44-42b4345eee5b)
+## Bandit Level 24 → Level 25
+![image](https://github.com/ChristianLeonardoSalasSandiel/EVIDENCIAS_DATA_SECURITY_/assets/54339839/0ee6cd27-1003-4519-b775-5f794b2b3c7a)
+## Bandit Level 25 → Level 26
+![image](https://github.com/ChristianLeonardoSalasSandiel/EVIDENCIAS_DATA_SECURITY_/assets/54339839/13ddebf5-2e86-4220-bd01-407beaf9d3f3)
+## Bandit Level 26 → Level 27
+![image](https://github.com/ChristianLeonardoSalasSandiel/EVIDENCIAS_DATA_SECURITY_/assets/54339839/4a02234e-3981-4337-82fe-71d55fe810d5)
+## Bandit Level 28 → Level 29
+![image](https://github.com/ChristianLeonardoSalasSandiel/EVIDENCIAS_DATA_SECURITY_/assets/54339839/4fdb0a45-419a-4481-96d9-c8434ee2b79c)
+## Bandit Level 29 → Level 30
+![image](https://github.com/ChristianLeonardoSalasSandiel/EVIDENCIAS_DATA_SECURITY_/assets/54339839/98c1b758-d644-4f49-a948-60633c7afb29)
+## Bandit Level 30 → Level 31
+![image](https://github.com/ChristianLeonardoSalasSandiel/EVIDENCIAS_DATA_SECURITY_/assets/54339839/e03d6a0b-9646-4d60-8ecb-e4cd98f3cc0f)
+## Bandit Level 31 → Level 32
+![image](https://github.com/ChristianLeonardoSalasSandiel/EVIDENCIAS_DATA_SECURITY_/assets/54339839/e4507743-5f81-4485-a9e5-bb0e972267a3)
+## Bandit Level 32 → Level 33
+![image](https://github.com/ChristianLeonardoSalasSandiel/EVIDENCIAS_DATA_SECURITY_/assets/54339839/297ecf96-ab6e-4e50-b5d1-159d47324d21)
+## Bandit Level 33 → Level 34
+![image](https://github.com/ChristianLeonardoSalasSandiel/EVIDENCIAS_DATA_SECURITY_/assets/54339839/3e08b859-efe4-4c71-9e18-f36f9c27783b)
+
 
