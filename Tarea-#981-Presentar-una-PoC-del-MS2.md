@@ -1,0 +1,8 @@
+![image](https://github.com/ChristianLeonardoSalasSandiel/EVIDENCIAS_DATA_SECURITY_/assets/54339839/f4e0766c-8079-4d1d-94d2-18520c922574)
+![image](https://github.com/ChristianLeonardoSalasSandiel/EVIDENCIAS_DATA_SECURITY_/assets/54339839/7b57fe1e-d2f8-4842-afa3-d6936aa4287d)
+![image](https://github.com/ChristianLeonardoSalasSandiel/EVIDENCIAS_DATA_SECURITY_/assets/54339839/61379f7b-5d7b-4bdc-a41b-bd09af6bfdc7)
+![image](https://github.com/ChristianLeonardoSalasSandiel/EVIDENCIAS_DATA_SECURITY_/assets/54339839/c5d2d2c8-fb9e-4de2-873d-e93f2cd7b850)
+![image](https://github.com/ChristianLeonardoSalasSandiel/EVIDENCIAS_DATA_SECURITY_/assets/54339839/8fd6ccaa-c51f-4bb4-bdb4-fb74a50a7095)
+![image](https://github.com/ChristianLeonardoSalasSandiel/EVIDENCIAS_DATA_SECURITY_/assets/54339839/a7dc6be7-875d-45c6-802e-4f783bc17add)
+![image](https://github.com/ChristianLeonardoSalasSandiel/EVIDENCIAS_DATA_SECURITY_/assets/54339839/7567c734-15ae-49df-82b6-d34f15bdb108)
+![image](https://github.com/ChristianLeonardoSalasSandiel/EVIDENCIAS_DATA_SECURITY_/assets/54339839/303dd683-7994-4922-8bc5-eea2c265961e)
