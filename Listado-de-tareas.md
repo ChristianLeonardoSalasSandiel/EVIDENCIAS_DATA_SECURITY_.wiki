@@ -7,7 +7,7 @@
 * > 1. Tarea #995 Investigar conceptos basicos de seguridad (CIA triad, Usability triangle, riesgo, MFA, vulnerabilidad, amenaza, impacto) y registrarlo en su bitacora, formato: sorprendeme 😉 😛 para martes 23/01/2024. LISTO :white_check_mark:
 * > 1. Tarea #994 Instalar Parrotsec, para martes 23/01/2024, subir screenshot a su bitacora. :white_check_mark:
 * > 1. Tarea #993 Adquirir un attiny85 para realizar una PoC. Proyecto, entregar PoC el dia 20 de Febrero 2024. :white_check_mark:
-* > 1. Tarea #992 Adquirir una ESP32, para realizar la PoC de WiFi para el segundo parcial
+* > 1. Tarea #992 Adquirir una ESP32, para realizar la PoC de WiFi para el segundo parcial :white_check_mark:
 * > 1. Tarea #991 Ver los videos de Python scripts que estan en mi canal de yutu y darle like, suscribir, comentar, pedir saludos :white_check_mark:
 * > 1. Tarea #990 Instalar
    VirtualBox :white_check_mark:
@@ -26,5 +26,9 @@
 * > 1. Tarea #986 Ver los siguientes videos:
    https://www.youtube.com/watch?v=_NNJ3BuNeaM Crear VM con CentOS usando Vagrant :white_check_mark:
    https://www.youtube.com/watch?v=x8IUPAHnoMI Analisis de OSI y TCP/IP con wireshark :white_check_mark:
-* > 1. Tarea #985 Realizar los ejercicios de SQLInjection de https://portswigger.net/web-security/sql-injection entregar antes del 08/02/2024
-* > 1. Tarea #984 Realizar los challenge de Bandit en overthewire, entregar para 01/03/2024
+* > 1. Tarea #985 Realizar los ejercicios de SQLInjection de https://portswigger.net/web-security/sql-injection entregar antes del 08/02/2024 :white_check_mark:
+* > 1. Tarea #984 Realizar los challenge de Bandit en overthewire, entregar para 01/03/2024 :white_check_mark:
+* > 1.Tarea #983 Realizar el hardening de un CentOS7 y validar su configuracion de seguridad con Wazuh
+* > 1.Tarea #982 Instalar un UTM y configurar el firewall creando una regla por cada servicio en el MS2
+* > 1.Tarea #981 Presentar una PoC del MS2 :white_check_mark:
+* > 1.Tarea #980 Aplicar el CIS Benchmark de su elección y configurar el servicio elegido y el agente en wazuh para que se refleje el hardening del sistema.
